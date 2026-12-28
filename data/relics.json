@@ -1,0 +1,60 @@
+{
+  "relics": [
+    {
+      "id": "olympus_badge", "name": "奥林匹斯徽章", "emblem": "徽", "rarity": "common",
+      "desc": "每场战斗开始时能量 +2。",
+      "hooks": [{ "type": "battle_start_energy", "value": 2 }]
+    },
+    {
+      "id": "thunder_hammer", "name": "雷霆神锤", "emblem": "锤", "rarity": "common",
+      "desc": "我方单位每次攻击附带 1 点额外伤害。",
+      "hooks": [{ "type": "player_attack_bonus", "value": 1 }]
+    },
+    {
+      "id": "fate_spindle", "name": "命运纺锤", "emblem": "纺", "rarity": "common",
+      "desc": "每场战斗开始时额外抽 1 张牌。",
+      "hooks": [{ "type": "battle_start_draw", "value": 1 }]
+    },
+    {
+      "id": "horn_plenty", "name": "丰饶之角", "emblem": "角", "rarity": "common",
+      "desc": "每场战斗胜利额外获得 10 金币。",
+      "hooks": [{ "type": "battle_gold_bonus", "value": 10 }]
+    },
+    {
+      "id": "golden_apple", "name": "金苹果", "emblem": "果", "rarity": "rare",
+      "desc": "主神觉醒槽充能速度 +25%。",
+      "hooks": [{ "type": "awakening_charge_mult", "value": 0.25 }]
+    },
+    {
+      "id": "titan_chains", "name": "泰坦枷锁", "emblem": "枷", "rarity": "rare",
+      "desc": "敌方单位最大生命 -10%（Boss 为 -5%）。",
+      "hooks": [
+        { "type": "enemy_hp_mult", "value": -0.1 },
+        { "type": "boss_hp_mult", "value": -0.05 }
+      ]
+    },
+    {
+      "id": "oracle_scroll", "name": "神谕卷轴", "emblem": "卷", "rarity": "rare",
+      "desc": "商店价格 -20%，每次进店可额外免费刷新 1 次。",
+      "hooks": [
+        { "type": "shop_discount", "value": 0.2 },
+        { "type": "shop_free_refresh", "value": 1 }
+      ]
+    },
+    {
+      "id": "phoenix_feather", "name": "凤凰羽", "emblem": "羽", "rarity": "epic",
+      "desc": "每场战斗限一次：主神受到致命伤害时保留 1 点生命并恢复 20% 最大生命。",
+      "hooks": [{ "type": "phoenix_feather", "value": 1 }]
+    },
+    {
+      "id": "war_horn", "name": "战争号角", "emblem": "号", "rarity": "epic",
+      "desc": "战斗开始时每条战线首个我方单位攻击力 +2。",
+      "hooks": [{ "type": "war_horn", "value": 2 }]
+    },
+    {
+      "id": "traveler_sandals", "name": "旅者草鞋", "emblem": "鞋", "rarity": "common",
+      "desc": "每经过一个节点恢复 3 点主神生命。",
+      "hooks": [{ "type": "node_heal", "value": 3 }]
+    }
+  ]
+}

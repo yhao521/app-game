@@ -1,0 +1,1145 @@
+{
+  "id": "chapter1",
+  "name": "第一章 · 众神初擂",
+  "rewards": {
+    "battle_gold": [
+      15,
+      25
+    ],
+    "elite_gold": [
+      30,
+      40
+    ],
+    "card_choices": 3,
+    "relic_choices": 3,
+    "skip_card_gold": 10
+  },
+  "layers": [
+    [
+      {
+        "type": "battle",
+        "encounter": "battle_1",
+        "title": "妖界前哨"
+      }
+    ],
+    [
+      {
+        "type": "battle",
+        "encounter": "battle_2",
+        "title": "迷雾岔路"
+      },
+      {
+        "type": "event",
+        "title": "奇遇"
+      }
+    ],
+    [
+      {
+        "type": "elite",
+        "encounter": "elite_1",
+        "title": "堕落神殿"
+      },
+      {
+        "type": "event",
+        "title": "奇遇"
+      }
+    ],
+    [
+      {
+        "type": "battle",
+        "encounter": "battle_3",
+        "title": "妖军营地"
+      },
+      {
+        "type": "shop",
+        "title": "云游商栈"
+      }
+    ],
+    [
+      {
+        "type": "elite",
+        "encounter": "elite_2",
+        "title": "混沌回廊"
+      },
+      {
+        "type": "rest",
+        "title": "星河营地"
+      }
+    ],
+    [
+      {
+        "type": "battle",
+        "encounter": "battle_2",
+        "title": "迷雾岔路"
+      },
+      {
+        "type": "event",
+        "title": "奇遇"
+      }
+    ],
+    [
+      {
+        "type": "shop",
+        "title": "云游商栈"
+      },
+      {
+        "type": "rest",
+        "title": "星河营地"
+      }
+    ],
+    [
+      {
+        "type": "boss",
+        "encounter": "boss_1",
+        "title": "混沌擂台"
+      }
+    ]
+  ],
+  "encounters": {
+    "battle_1": {
+      "name": "妖界前哨",
+      "core_name": "妖界前哨",
+      "core_hp": 80,
+      "waves": [
+        {
+          "tick": 4,
+          "spawns": [
+            {
+              "lane": 0,
+              "enemy": "imp"
+            },
+            {
+              "lane": 2,
+              "enemy": "imp"
+            }
+          ]
+        },
+        {
+          "tick": 16,
+          "spawns": [
+            {
+              "lane": 0,
+              "enemy": "imp_archer"
+            },
+            {
+              "lane": 1,
+              "enemy": "imp"
+            }
+          ]
+        },
+        {
+          "tick": 28,
+          "spawns": [
+            {
+              "lane": 0,
+              "enemy": "imp"
+            },
+            {
+              "lane": 1,
+              "enemy": "imp_guard"
+            },
+            {
+              "lane": 2,
+              "enemy": "imp"
+            }
+          ]
+        },
+        {
+          "tick": 40,
+          "spawns": [
+            {
+              "lane": 0,
+              "enemy": "imp_brute"
+            },
+            {
+              "lane": 1,
+              "enemy": "imp"
+            },
+            {
+              "lane": 2,
+              "enemy": "imp_archer"
+            }
+          ]
+        },
+        {
+          "tick": 52,
+          "spawns": [
+            {
+              "lane": 0,
+              "enemy": "imp_guard"
+            },
+            {
+              "lane": 2,
+              "enemy": "imp"
+            }
+          ]
+        },
+        {
+          "tick": 64,
+          "spawns": [
+            {
+              "lane": 0,
+              "enemy": "imp"
+            },
+            {
+              "lane": 1,
+              "enemy": "imp"
+            },
+            {
+              "lane": 2,
+              "enemy": "imp_brute"
+            }
+          ]
+        },
+        {
+          "tick": 76,
+          "spawns": [
+            {
+              "lane": 0,
+              "enemy": "imp_archer"
+            },
+            {
+              "lane": 1,
+              "enemy": "imp_guard"
+            },
+            {
+              "lane": 2,
+              "enemy": "imp"
+            }
+          ]
+        },
+        {
+          "tick": 88,
+          "spawns": [
+            {
+              "lane": 0,
+              "enemy": "imp"
+            },
+            {
+              "lane": 1,
+              "enemy": "imp_brute"
+            },
+            {
+              "lane": 2,
+              "enemy": "imp_guard"
+            }
+          ]
+        },
+        {
+          "tick": 100,
+          "spawns": [
+            {
+              "lane": 0,
+              "enemy": "imp_archer"
+            },
+            {
+              "lane": 1,
+              "enemy": "imp"
+            }
+          ]
+        }
+      ]
+    },
+    "battle_2": {
+      "name": "迷雾岔路",
+      "core_name": "迷雾岔路",
+      "core_hp": 95,
+      "waves": [
+        {
+          "tick": 4,
+          "spawns": [
+            {
+              "lane": 0,
+              "enemy": "imp"
+            },
+            {
+              "lane": 1,
+              "enemy": "imp"
+            },
+            {
+              "lane": 2,
+              "enemy": "imp"
+            }
+          ]
+        },
+        {
+          "tick": 16,
+          "spawns": [
+            {
+              "lane": 0,
+              "enemy": "imp_archer"
+            },
+            {
+              "lane": 1,
+              "enemy": "imp"
+            },
+            {
+              "lane": 2,
+              "enemy": "imp"
+            }
+          ]
+        },
+        {
+          "tick": 28,
+          "spawns": [
+            {
+              "lane": 0,
+              "enemy": "imp"
+            },
+            {
+              "lane": 1,
+              "enemy": "imp_shaman"
+            },
+            {
+              "lane": 2,
+              "enemy": "imp_guard"
+            }
+          ]
+        },
+        {
+          "tick": 40,
+          "spawns": [
+            {
+              "lane": 0,
+              "enemy": "imp_guard"
+            },
+            {
+              "lane": 1,
+              "enemy": "imp"
+            },
+            {
+              "lane": 2,
+              "enemy": "imp_archer"
+            }
+          ]
+        },
+        {
+          "tick": 52,
+          "spawns": [
+            {
+              "lane": 0,
+              "enemy": "imp_brute"
+            },
+            {
+              "lane": 1,
+              "enemy": "imp_archer"
+            },
+            {
+              "lane": 2,
+              "enemy": "imp"
+            }
+          ]
+        },
+        {
+          "tick": 64,
+          "spawns": [
+            {
+              "lane": 0,
+              "enemy": "imp"
+            },
+            {
+              "lane": 1,
+              "enemy": "imp_guard"
+            },
+            {
+              "lane": 2,
+              "enemy": "imp_shaman"
+            }
+          ]
+        },
+        {
+          "tick": 76,
+          "spawns": [
+            {
+              "lane": 0,
+              "enemy": "imp_archer"
+            },
+            {
+              "lane": 1,
+              "enemy": "imp_archer"
+            },
+            {
+              "lane": 2,
+              "enemy": "imp_brute"
+            }
+          ]
+        },
+        {
+          "tick": 88,
+          "spawns": [
+            {
+              "lane": 0,
+              "enemy": "imp_guard"
+            },
+            {
+              "lane": 1,
+              "enemy": "imp"
+            },
+            {
+              "lane": 2,
+              "enemy": "imp_guard"
+            }
+          ]
+        },
+        {
+          "tick": 100,
+          "spawns": [
+            {
+              "lane": 0,
+              "enemy": "imp_brute"
+            },
+            {
+              "lane": 1,
+              "enemy": "imp_shaman"
+            },
+            {
+              "lane": 2,
+              "enemy": "imp_archer"
+            }
+          ]
+        }
+      ]
+    },
+    "battle_3": {
+      "name": "妖军营地",
+      "core_name": "妖军营地",
+      "core_hp": 100,
+      "waves": [
+        {
+          "tick": 4,
+          "spawns": [
+            {
+              "lane": 0,
+              "enemy": "imp"
+            },
+            {
+              "lane": 1,
+              "enemy": "imp"
+            },
+            {
+              "lane": 2,
+              "enemy": "imp"
+            }
+          ]
+        },
+        {
+          "tick": 16,
+          "spawns": [
+            {
+              "lane": 0,
+              "enemy": "imp_guard"
+            },
+            {
+              "lane": 1,
+              "enemy": "imp_archer"
+            },
+            {
+              "lane": 2,
+              "enemy": "imp"
+            }
+          ]
+        },
+        {
+          "tick": 28,
+          "spawns": [
+            {
+              "lane": 0,
+              "enemy": "imp_shaman"
+            },
+            {
+              "lane": 1,
+              "enemy": "imp_brute"
+            },
+            {
+              "lane": 2,
+              "enemy": "imp"
+            }
+          ]
+        },
+        {
+          "tick": 40,
+          "spawns": [
+            {
+              "lane": 0,
+              "enemy": "imp_guard"
+            },
+            {
+              "lane": 1,
+              "enemy": "imp"
+            },
+            {
+              "lane": 2,
+              "enemy": "imp_archer"
+            }
+          ]
+        },
+        {
+          "tick": 52,
+          "spawns": [
+            {
+              "lane": 0,
+              "enemy": "imp_archer"
+            },
+            {
+              "lane": 1,
+              "enemy": "imp_brute"
+            },
+            {
+              "lane": 2,
+              "enemy": "imp_guard"
+            }
+          ]
+        },
+        {
+          "tick": 64,
+          "spawns": [
+            {
+              "lane": 0,
+              "enemy": "imp_guard"
+            },
+            {
+              "lane": 1,
+              "enemy": "imp_shaman"
+            },
+            {
+              "lane": 2,
+              "enemy": "imp_brute"
+            }
+          ]
+        },
+        {
+          "tick": 76,
+          "spawns": [
+            {
+              "lane": 0,
+              "enemy": "imp_archer"
+            },
+            {
+              "lane": 1,
+              "enemy": "imp_archer"
+            },
+            {
+              "lane": 2,
+              "enemy": "imp_guard"
+            }
+          ]
+        },
+        {
+          "tick": 88,
+          "spawns": [
+            {
+              "lane": 0,
+              "enemy": "imp_brute"
+            },
+            {
+              "lane": 1,
+              "enemy": "imp_guard"
+            },
+            {
+              "lane": 2,
+              "enemy": "imp_shaman"
+            }
+          ]
+        },
+        {
+          "tick": 100,
+          "spawns": [
+            {
+              "lane": 0,
+              "enemy": "imp_guard"
+            },
+            {
+              "lane": 1,
+              "enemy": "imp"
+            },
+            {
+              "lane": 2,
+              "enemy": "imp"
+            }
+          ]
+        },
+        {
+          "tick": 112,
+          "spawns": [
+            {
+              "lane": 0,
+              "enemy": "imp_brute"
+            },
+            {
+              "lane": 1,
+              "enemy": "imp_shaman"
+            },
+            {
+              "lane": 2,
+              "enemy": "imp_archer"
+            }
+          ]
+        }
+      ]
+    },
+    "elite_1": {
+      "name": "堕落神殿",
+      "core_name": "堕落神殿",
+      "core_hp": 100,
+      "elite": true,
+      "waves": [
+        {
+          "tick": 4,
+          "spawns": [
+            {
+              "lane": 0,
+              "enemy": "imp"
+            },
+            {
+              "lane": 2,
+              "enemy": "imp"
+            }
+          ]
+        },
+        {
+          "tick": 17,
+          "spawns": [
+            {
+              "lane": 0,
+              "enemy": "imp_archer"
+            },
+            {
+              "lane": 1,
+              "enemy": "imp_guard"
+            }
+          ]
+        },
+        {
+          "tick": 30,
+          "spawns": [
+            {
+              "lane": 0,
+              "enemy": "imp"
+            },
+            {
+              "lane": 1,
+              "enemy": "fallen_guard"
+            }
+          ]
+        },
+        {
+          "tick": 43,
+          "spawns": [
+            {
+              "lane": 0,
+              "enemy": "imp_archer"
+            },
+            {
+              "lane": 1,
+              "enemy": "imp"
+            },
+            {
+              "lane": 2,
+              "enemy": "imp_archer"
+            }
+          ]
+        },
+        {
+          "tick": 56,
+          "spawns": [
+            {
+              "lane": 0,
+              "enemy": "imp_shaman"
+            },
+            {
+              "lane": 1,
+              "enemy": "imp_guard"
+            },
+            {
+              "lane": 2,
+              "enemy": "imp_guard"
+            }
+          ]
+        },
+        {
+          "tick": 69,
+          "spawns": [
+            {
+              "lane": 0,
+              "enemy": "imp_brute"
+            },
+            {
+              "lane": 1,
+              "enemy": "imp_brute"
+            },
+            {
+              "lane": 2,
+              "enemy": "imp_archer"
+            }
+          ]
+        },
+        {
+          "tick": 82,
+          "spawns": [
+            {
+              "lane": 0,
+              "enemy": "imp_archer"
+            },
+            {
+              "lane": 2,
+              "enemy": "fallen_guard"
+            }
+          ]
+        },
+        {
+          "tick": 95,
+          "spawns": [
+            {
+              "lane": 0,
+              "enemy": "imp_shaman"
+            },
+            {
+              "lane": 1,
+              "enemy": "imp_guard"
+            },
+            {
+              "lane": 2,
+              "enemy": "imp_shaman"
+            }
+          ]
+        },
+        {
+          "tick": 108,
+          "spawns": [
+            {
+              "lane": 0,
+              "enemy": "imp_brute"
+            },
+            {
+              "lane": 1,
+              "enemy": "fallen_guard"
+            },
+            {
+              "lane": 2,
+              "enemy": "imp_archer"
+            }
+          ]
+        }
+      ]
+    },
+    "elite_2": {
+      "name": "混沌回廊",
+      "core_name": "混沌回廊",
+      "core_hp": 100,
+      "elite": true,
+      "waves": [
+        {
+          "tick": 4,
+          "spawns": [
+            {
+              "lane": 0,
+              "enemy": "imp"
+            },
+            {
+              "lane": 1,
+              "enemy": "imp"
+            },
+            {
+              "lane": 2,
+              "enemy": "imp"
+            }
+          ]
+        },
+        {
+          "tick": 17,
+          "spawns": [
+            {
+              "lane": 0,
+              "enemy": "imp_guard"
+            },
+            {
+              "lane": 1,
+              "enemy": "imp_archer"
+            },
+            {
+              "lane": 2,
+              "enemy": "imp"
+            }
+          ]
+        },
+        {
+          "tick": 30,
+          "spawns": [
+            {
+              "lane": 0,
+              "enemy": "fallen_guard"
+            },
+            {
+              "lane": 1,
+              "enemy": "imp_shaman"
+            }
+          ]
+        },
+        {
+          "tick": 43,
+          "spawns": [
+            {
+              "lane": 0,
+              "enemy": "imp_brute"
+            },
+            {
+              "lane": 1,
+              "enemy": "imp_archer"
+            },
+            {
+              "lane": 2,
+              "enemy": "imp"
+            }
+          ]
+        },
+        {
+          "tick": 56,
+          "spawns": [
+            {
+              "lane": 0,
+              "enemy": "imp_guard"
+            },
+            {
+              "lane": 1,
+              "enemy": "imp_shaman"
+            },
+            {
+              "lane": 2,
+              "enemy": "imp"
+            }
+          ]
+        },
+        {
+          "tick": 69,
+          "spawns": [
+            {
+              "lane": 0,
+              "enemy": "imp_archer"
+            },
+            {
+              "lane": 1,
+              "enemy": "imp_brute"
+            },
+            {
+              "lane": 2,
+              "enemy": "imp_archer"
+            }
+          ]
+        },
+        {
+          "tick": 82,
+          "spawns": [
+            {
+              "lane": 0,
+              "enemy": "fallen_guard"
+            },
+            {
+              "lane": 1,
+              "enemy": "imp_guard"
+            }
+          ]
+        },
+        {
+          "tick": 95,
+          "spawns": [
+            {
+              "lane": 0,
+              "enemy": "imp_shaman"
+            },
+            {
+              "lane": 1,
+              "enemy": "imp_archer"
+            },
+            {
+              "lane": 2,
+              "enemy": "imp"
+            }
+          ]
+        },
+        {
+          "tick": 108,
+          "spawns": [
+            {
+              "lane": 0,
+              "enemy": "imp_guard"
+            },
+            {
+              "lane": 1,
+              "enemy": "imp_shaman"
+            },
+            {
+              "lane": 2,
+              "enemy": "imp_archer"
+            }
+          ]
+        }
+      ]
+    },
+    "boss_1": {
+      "name": "混沌擂台",
+      "core_name": "混沌魔像·卡俄斯",
+      "core_hp": 480,
+      "boss": {
+        "enemy": "chaos_boss",
+        "name": "混沌魔像·卡俄斯",
+        "emblem": "混",
+        "atk": 5,
+        "rift_damage": 8,
+        "phases": [
+          {
+            "threshold": 1.0,
+            "attack_interval": 9,
+            "summon_interval": 8,
+            "summon_enemy": "imp",
+            "summon_lanes": 1,
+            "aoe_interval": 0,
+            "aoe_damage": 0
+          },
+          {
+            "threshold": 0.66,
+            "attack_interval": 9,
+            "summon_interval": 8,
+            "summon_enemy": "imp",
+            "summon_lanes": 1,
+            "aoe_interval": 12,
+            "aoe_damage": 3
+          },
+          {
+            "threshold": 0.33,
+            "attack_interval": 8,
+            "summon_interval": 12,
+            "summon_enemy": "imp",
+            "summon_lanes": 2,
+            "aoe_interval": 14,
+            "aoe_damage": 4
+          }
+        ]
+      },
+      "waves": [
+        {
+          "tick": 10,
+          "spawns": [
+            {
+              "lane": 0,
+              "enemy": "imp"
+            },
+            {
+              "lane": 2,
+              "enemy": "imp"
+            }
+          ]
+        },
+        {
+          "tick": 45,
+          "spawns": [
+            {
+              "lane": 0,
+              "enemy": "imp_archer"
+            },
+            {
+              "lane": 1,
+              "enemy": "imp_guard"
+            }
+          ]
+        },
+        {
+          "tick": 80,
+          "spawns": [
+            {
+              "lane": 0,
+              "enemy": "imp_archer"
+            },
+            {
+              "lane": 2,
+              "enemy": "imp_archer"
+            }
+          ]
+        },
+        {
+          "tick": 115,
+          "spawns": [
+            {
+              "lane": 1,
+              "enemy": "imp_brute"
+            },
+            {
+              "lane": 2,
+              "enemy": "imp_guard"
+            }
+          ]
+        },
+        {
+          "tick": 150,
+          "spawns": [
+            {
+              "lane": 0,
+              "enemy": "imp_brute"
+            },
+            {
+              "lane": 1,
+              "enemy": "imp_shaman"
+            },
+            {
+              "lane": 2,
+              "enemy": "imp"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "events": {
+    "spring": {
+      "name": "神泉",
+      "emblem": "泉",
+      "text": "林间有一眼神泉，泉水泛着微光，空气中弥漫着清甜的气息。",
+      "options": [
+        {
+          "text": "畅饮神泉",
+          "effects": [
+            {
+              "type": "heal",
+              "value": 15
+            }
+          ],
+          "result": "泉水沁人心脾，主神恢复了 15 点生命。"
+        },
+        {
+          "text": "装满水袋再上路",
+          "effects": [
+            {
+              "type": "damage",
+              "value": 4
+            },
+            {
+              "type": "gold",
+              "value": 25
+            }
+          ],
+          "result": "你忍痛装满了神泉，失去 4 点生命，获得 25 金币。"
+        }
+      ]
+    },
+    "relic_ruin": {
+      "name": "遗落的神器",
+      "emblem": "器",
+      "text": "断壁残垣之间，一件古神遗落的神器静静悬浮，似乎带着某种代价。",
+      "options": [
+        {
+          "text": "拿走神器",
+          "effects": [
+            {
+              "type": "random_relic"
+            },
+            {
+              "type": "damage",
+              "value": 10
+            }
+          ],
+          "result": "神器认主！你获得了「{name}」，但失去了 10 点生命。"
+        },
+        {
+          "text": "恭敬离开",
+          "effects": [
+            {
+              "type": "gold",
+              "value": 8
+            }
+          ],
+          "result": "你在废墟里捡到几枚金币（+8）。"
+        }
+      ]
+    },
+    "dice": {
+      "name": "赌徒的骰子",
+      "emblem": "骰",
+      "text": "一位蒙面赌徒摇着骰盅拦住去路：「押 20 金币，赢了双倍奉还！」",
+      "options": [
+        {
+          "text": "押注 20 金币",
+          "requires_gold": 20,
+          "effects": [
+            {
+              "type": "gamble",
+              "cost": 20,
+              "win": 40
+            }
+          ],
+          "result": ""
+        },
+        {
+          "text": "不赌为赢",
+          "effects": [],
+          "result": "你笑着摇了摇头，转身离开。"
+        }
+      ]
+    },
+    "bard": {
+      "name": "云游说书人",
+      "emblem": "书",
+      "text": "说书人正眉飞色舞地讲着众神擂台的传说，见你路过便凑了上来。",
+      "options": [
+        {
+          "text": "付 10 金币点一段新故事",
+          "requires_gold": 10,
+          "effects": [
+            {
+              "type": "gold",
+              "value": -10
+            },
+            {
+              "type": "random_card"
+            }
+          ],
+          "result": "说书人讲得精彩，送了你一张卡牌：「{name}」。"
+        },
+        {
+          "text": "免费听个热闹",
+          "effects": [
+            {
+              "type": "heal",
+              "value": 5
+            }
+          ],
+          "result": "故事很精彩，你听得神清气爽（恢复 5 点生命）。"
+        }
+      ]
+    },
+    "lost_beast": {
+      "name": "迷路的小神兽",
+      "emblem": "兽",
+      "text": "一只圆滚滚的小神兽在树下打转，看到你便委屈地叫了一声。",
+      "options": [
+        {
+          "text": "收留它",
+          "effects": [
+            {
+              "type": "random_card"
+            },
+            {
+              "type": "heal",
+              "value": 5
+            }
+          ],
+          "result": "小神兽送你一张卡牌「{name}」作为谢礼，还蹭了蹭你（恢复 5 点生命）。"
+        },
+        {
+          "text": "送它回山林",
+          "effects": [
+            {
+              "type": "gold",
+              "value": 12
+            }
+          ],
+          "result": "你在它窝边发现了几枚金币（+12）。"
+        }
+      ]
+    }
+  },
+  "shops": {
+    "default": {
+      "card_slots": 2,
+      "relic_slots": 1
+    }
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "enemies": {
+    "imp": {
+      "name": "小妖",
+      "short_name": "小妖",
+      "emblem": "妖",
+      "hp": 6,
+      "atk": 2,
+      "attack_interval": 4,
+      "keywords": []
+    },
+    "imp_guard": {
+      "name": "妖盾卫",
+      "short_name": "妖盾",
+      "emblem": "盾",
+      "hp": 12,
+      "atk": 2,
+      "attack_interval": 4,
+      "keywords": [
+        "shield"
+      ],
+      "shield": 3
+    },
+    "imp_archer": {
+      "name": "妖弓手",
+      "short_name": "妖弓",
+      "emblem": "弓",
+      "hp": 5,
+      "atk": 3,
+      "attack_interval": 4,
+      "keywords": [
+        "ranged"
+      ]
+    },
+    "imp_shaman": {
+      "name": "妖巫",
+      "short_name": "妖巫",
+      "emblem": "巫",
+      "hp": 7,
+      "atk": 2,
+      "attack_interval": 4,
+      "keywords": [
+        "heal"
+      ],
+      "heal_power": 1,
+      "heal_interval": 6
+    },
+    "imp_brute": {
+      "name": "妖力士",
+      "short_name": "力士",
+      "emblem": "力",
+      "hp": 16,
+      "atk": 4,
+      "attack_interval": 5,
+      "keywords": [
+        "splash"
+      ]
+    },
+    "fallen_guard": {
+      "name": "堕落神卫",
+      "short_name": "神卫",
+      "emblem": "堕",
+      "hp": 30,
+      "atk": 4,
+      "attack_interval": 4,
+      "keywords": [
+        "shield",
+        "splash"
+      ],
+      "shield": 6
+    },
+    "chaos_boss": {
+      "name": "混沌魔像·卡俄斯",
+      "short_name": "卡俄斯",
+      "emblem": "混",
+      "hp": 300,
+      "atk": 8,
+      "attack_interval": 8,
+      "keywords": []
+    }
+  },
+  "tokens": {
+    "token_mudman": {
+      "name": "泥人",
+      "short_name": "泥人",
+      "emblem": "泥",
+      "hp": 1,
+      "atk": 2,
+      "attack_interval": 3,
+      "keywords": []
+    },
+    "token_stone_spirit": {
+      "name": "五色石灵",
+      "short_name": "石灵",
+      "emblem": "石",
+      "hp": 4,
+      "atk": 3,
+      "attack_interval": 4,
+      "keywords": [
+        "shield"
+      ],
+      "shield": 2
+    }
+  }
+}

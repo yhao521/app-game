@@ -1,0 +1,499 @@
+{
+  "cards": [
+    {
+      "id": "zeus_spearman",
+      "god": "zeus",
+      "name": "奥林匹斯枪兵",
+      "short_name": "枪兵",
+      "emblem": "枪",
+      "type": "unit",
+      "rarity": "common",
+      "cost": 1,
+      "desc": "朴实可靠的圣山守卫。",
+      "unit": {
+        "hp": 3,
+        "atk": 2,
+        "attack_interval": 3,
+        "keywords": []
+      }
+    },
+    {
+      "id": "zeus_thunder_guard",
+      "god": "zeus",
+      "name": "雷盾卫兵",
+      "short_name": "雷盾",
+      "emblem": "盾",
+      "type": "unit",
+      "rarity": "common",
+      "cost": 2,
+      "desc": "护盾 3。",
+      "unit": {
+        "hp": 8,
+        "atk": 2,
+        "attack_interval": 4,
+        "keywords": [
+          "shield"
+        ],
+        "shield": 3
+      }
+    },
+    {
+      "id": "zeus_archer",
+      "god": "zeus",
+      "name": "雷电弓手",
+      "short_name": "雷弓",
+      "emblem": "弓",
+      "type": "unit",
+      "rarity": "common",
+      "cost": 2,
+      "desc": "远程：站在后排也能攻击。",
+      "unit": {
+        "hp": 4,
+        "atk": 3,
+        "attack_interval": 4,
+        "keywords": [
+          "ranged"
+        ]
+      }
+    },
+    {
+      "id": "zeus_priest",
+      "god": "zeus",
+      "name": "雷霆祭司",
+      "short_name": "祭司",
+      "emblem": "祭",
+      "type": "unit",
+      "rarity": "rare",
+      "cost": 2,
+      "desc": "登场：本路所有友方单位攻击 +1。",
+      "unit": {
+        "hp": 5,
+        "atk": 2,
+        "attack_interval": 4,
+        "keywords": [],
+        "on_deploy": [
+          {
+            "type": "buff_lane_atk",
+            "lane": "same",
+            "amount": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "zeus_hermes",
+      "god": "zeus",
+      "name": "赫尔墨斯信使",
+      "short_name": "信使",
+      "emblem": "使",
+      "type": "unit",
+      "rarity": "common",
+      "cost": 1,
+      "desc": "迅捷：首次攻击更快。",
+      "unit": {
+        "hp": 2,
+        "atk": 2,
+        "attack_interval": 3,
+        "keywords": [
+          "swift"
+        ]
+      }
+    },
+    {
+      "id": "zeus_storm_eagle",
+      "god": "zeus",
+      "name": "风暴鹰",
+      "short_name": "风鹰",
+      "emblem": "鹰",
+      "type": "unit",
+      "rarity": "rare",
+      "cost": 3,
+      "desc": "迅捷、远程。",
+      "unit": {
+        "hp": 5,
+        "atk": 4,
+        "attack_interval": 3,
+        "keywords": [
+          "swift",
+          "ranged"
+        ]
+      }
+    },
+    {
+      "id": "zeus_shield_squire",
+      "god": "zeus",
+      "name": "神盾侍从",
+      "short_name": "侍从",
+      "emblem": "卫",
+      "type": "unit",
+      "rarity": "rare",
+      "cost": 3,
+      "desc": "护盾 4。",
+      "unit": {
+        "hp": 9,
+        "atk": 3,
+        "attack_interval": 4,
+        "keywords": [
+          "shield"
+        ],
+        "shield": 4
+      }
+    },
+    {
+      "id": "zeus_chariot",
+      "god": "zeus",
+      "name": "闪电战车",
+      "short_name": "战车",
+      "emblem": "车",
+      "type": "unit",
+      "rarity": "epic",
+      "cost": 4,
+      "desc": "溅射：攻击时对目标身后的敌人造成 50% 伤害。",
+      "unit": {
+        "hp": 8,
+        "atk": 6,
+        "attack_interval": 4,
+        "keywords": [
+          "splash"
+        ]
+      }
+    },
+    {
+      "id": "zeus_ares_shade",
+      "god": "zeus",
+      "name": "战神幻影",
+      "short_name": "战影",
+      "emblem": "战",
+      "type": "unit",
+      "rarity": "epic",
+      "cost": 5,
+      "desc": "连击：每次攻击后追加一次 50% 伤害的攻击。",
+      "unit": {
+        "hp": 10,
+        "atk": 7,
+        "attack_interval": 4,
+        "keywords": [
+          "combo"
+        ]
+      }
+    },
+    {
+      "id": "zeus_thunder_titan",
+      "god": "zeus",
+      "name": "雷云巨人",
+      "short_name": "巨人",
+      "emblem": "巨",
+      "type": "unit",
+      "rarity": "epic",
+      "cost": 6,
+      "desc": "亡语：对所有敌方单位造成 3 点伤害。",
+      "unit": {
+        "hp": 14,
+        "atk": 10,
+        "attack_interval": 5,
+        "keywords": [],
+        "on_death": [
+          {
+            "type": "damage_all_enemies",
+            "amount": 3
+          }
+        ]
+      }
+    },
+    {
+      "id": "zeus_fallbolt",
+      "god": "zeus",
+      "name": "落雷",
+      "short_name": "落雷",
+      "emblem": "闪",
+      "type": "spell",
+      "rarity": "common",
+      "cost": 2,
+      "desc": "对所选战线最前方的敌方单位造成 6 点伤害。",
+      "effects": [
+        {
+          "type": "damage_front",
+          "lane": "target",
+          "amount": 6
+        }
+      ]
+    },
+    {
+      "id": "zeus_thunderstorm",
+      "god": "zeus",
+      "name": "雷霆风暴",
+      "short_name": "雷暴",
+      "emblem": "暴",
+      "type": "spell",
+      "rarity": "epic",
+      "cost": 5,
+      "desc": "对所有敌方单位造成 4 点伤害。",
+      "effects": [
+        {
+          "type": "damage_all_enemies",
+          "amount": 4
+        }
+      ]
+    },
+    {
+      "id": "nuwa_mudman",
+      "god": "nuwa",
+      "name": "泥人小兵",
+      "short_name": "泥人",
+      "emblem": "泥",
+      "type": "unit",
+      "rarity": "common",
+      "cost": 1,
+      "desc": "亡语：在本路召唤 1 个泥人小兵。",
+      "unit": {
+        "hp": 2,
+        "atk": 3,
+        "attack_interval": 3,
+        "keywords": [],
+        "on_death": [
+          {
+            "type": "summon",
+            "unit_id": "token_mudman",
+            "lane": "same",
+            "count": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "nuwa_stone_spirit",
+      "god": "nuwa",
+      "name": "五色石灵",
+      "short_name": "石灵",
+      "emblem": "石",
+      "type": "unit",
+      "rarity": "common",
+      "cost": 1,
+      "desc": "护盾 2。",
+      "unit": {
+        "hp": 4,
+        "atk": 3,
+        "attack_interval": 4,
+        "keywords": [
+          "shield"
+        ],
+        "shield": 2
+      }
+    },
+    {
+      "id": "nuwa_kunlun_guard",
+      "god": "nuwa",
+      "name": "昆仑守卫",
+      "short_name": "昆仑",
+      "emblem": "昆",
+      "type": "unit",
+      "rarity": "common",
+      "cost": 2,
+      "desc": "护盾 3。",
+      "unit": {
+        "hp": 8,
+        "atk": 3,
+        "attack_interval": 4,
+        "keywords": [
+          "shield"
+        ],
+        "shield": 3
+      }
+    },
+    {
+      "id": "nuwa_snake_maid",
+      "god": "nuwa",
+      "name": "灵蛇侍女",
+      "short_name": "灵蛇",
+      "emblem": "蛇",
+      "type": "unit",
+      "rarity": "common",
+      "cost": 2,
+      "desc": "治疗：每 4 拍为同路生命比例最低的友方恢复攻击力数值的生命。",
+      "unit": {
+        "hp": 4,
+        "atk": 3,
+        "attack_interval": 4,
+        "keywords": [
+          "heal"
+        ]
+      }
+    },
+    {
+      "id": "nuwa_vine_envoy",
+      "god": "nuwa",
+      "name": "藤蔓使者",
+      "short_name": "藤使",
+      "emblem": "藤",
+      "type": "unit",
+      "rarity": "rare",
+      "cost": 2,
+      "desc": "治疗。登场：恢复主神 4 点生命。",
+      "unit": {
+        "hp": 5,
+        "atk": 3,
+        "attack_interval": 4,
+        "keywords": [
+          "heal"
+        ],
+        "on_deploy": [
+          {
+            "type": "heal_god",
+            "amount": 4
+          }
+        ]
+      }
+    },
+    {
+      "id": "nuwa_fox",
+      "god": "nuwa",
+      "name": "灵狐",
+      "short_name": "灵狐",
+      "emblem": "狐",
+      "type": "unit",
+      "rarity": "common",
+      "cost": 3,
+      "desc": "迅捷：首次攻击更快。",
+      "unit": {
+        "hp": 4,
+        "atk": 4,
+        "attack_interval": 3,
+        "keywords": [
+          "swift"
+        ]
+      }
+    },
+    {
+      "id": "nuwa_priest",
+      "god": "nuwa",
+      "name": "造物祭师",
+      "short_name": "祭师",
+      "emblem": "祭",
+      "type": "unit",
+      "rarity": "rare",
+      "cost": 3,
+      "desc": "登场：本路所有友方单位获得 4 点护盾。",
+      "unit": {
+        "hp": 7,
+        "atk": 4,
+        "attack_interval": 4,
+        "keywords": [],
+        "on_deploy": [
+          {
+            "type": "shield_lane_allies",
+            "lane": "same",
+            "amount": 4
+          }
+        ]
+      }
+    },
+    {
+      "id": "nuwa_stone_statue",
+      "god": "nuwa",
+      "name": "补天石像",
+      "short_name": "石像",
+      "emblem": "像",
+      "type": "unit",
+      "rarity": "rare",
+      "cost": 4,
+      "desc": "护盾 5。",
+      "unit": {
+        "hp": 12,
+        "atk": 5,
+        "attack_interval": 4,
+        "keywords": [
+          "shield"
+        ],
+        "shield": 5
+      }
+    },
+    {
+      "id": "nuwa_xuannv",
+      "god": "nuwa",
+      "name": "九天玄女",
+      "short_name": "玄女",
+      "emblem": "玄",
+      "type": "unit",
+      "rarity": "epic",
+      "cost": 4,
+      "desc": "远程：站在后排也能攻击。",
+      "unit": {
+        "hp": 6,
+        "atk": 5,
+        "attack_interval": 3,
+        "keywords": [
+          "ranged"
+        ]
+      }
+    },
+    {
+      "id": "nuwa_baize",
+      "god": "nuwa",
+      "name": "白泽",
+      "short_name": "白泽",
+      "emblem": "泽",
+      "type": "unit",
+      "rarity": "epic",
+      "cost": 5,
+      "desc": "治疗、连击。",
+      "unit": {
+        "hp": 10,
+        "atk": 6,
+        "attack_interval": 4,
+        "keywords": [
+          "heal",
+          "combo"
+        ]
+      }
+    },
+    {
+      "id": "nuwa_genesis",
+      "god": "nuwa",
+      "name": "创生",
+      "short_name": "创生",
+      "emblem": "生",
+      "type": "spell",
+      "rarity": "rare",
+      "cost": 2,
+      "desc": "所选战线所有友方恢复 6 点生命，抽 1 张牌。",
+      "effects": [
+        {
+          "type": "heal_lane_allies",
+          "lane": "target",
+          "amount": 6
+        },
+        {
+          "type": "draw",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "nuwa_mend_sky",
+      "god": "nuwa",
+      "name": "补天",
+      "short_name": "补天",
+      "emblem": "天",
+      "type": "spell",
+      "rarity": "epic",
+      "cost": 4,
+      "desc": "所有友方获得 5 点护盾并恢复 5 点生命，主神恢复 8 点生命。",
+      "effects": [
+        {
+          "type": "shield_lane_allies",
+          "lane": "all",
+          "amount": 5
+        },
+        {
+          "type": "heal_lane_allies",
+          "lane": "all",
+          "amount": 5
+        },
+        {
+          "type": "heal_god",
+          "amount": 8
+        }
+      ]
+    }
+  ]
+}

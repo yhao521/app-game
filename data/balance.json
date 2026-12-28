@@ -1,0 +1,45 @@
+{
+  "tick_seconds": 0.5,
+  "max_speed": 2.0,
+  "energy": {
+    "max": 10,
+    "start": 4,
+    "regen_interval_ticks": 2
+  },
+  "hand": {
+    "start": 4,
+    "max": 8,
+    "draw_interval_ticks": 4
+  },
+  "lane_capacity": 5,
+  "awakening": {
+    "max": 100,
+    "per_damage": 1,
+    "per_kill": 8,
+    "per_god_damage": 2
+  },
+  "heal_interval_ticks": 4,
+  "splash_ratio": 0.5,
+  "combo_ratio": 0.5,
+  "overtime": {
+    "start_tick": 600,
+    "damage": 2,
+    "interval_ticks": 2
+  },
+  "rest": {
+    "heal_percent": 0.3,
+    "gold": 20
+  },
+  "shop": {
+    "refresh_cost": 10,
+    "heal_percent": 0.25,
+    "prices": {
+      "card_common": 20,
+      "card_rare": 28,
+      "card_epic": 36,
+      "relic": 60,
+      "heal": 25,
+      "remove": 30
+    }
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "gods": [
+    {
+      "id": "zeus",
+      "name": "宙斯",
+      "title": "雷霆之主",
+      "emblem": "雷",
+      "color": "#3f7bff",
+      "hp": 100,
+      "desc": "奥林匹斯的众神之王，擅长雷法爆发与连击压制。",
+      "awakening": {
+        "name": "万钧雷霆",
+        "emblem": "霆",
+        "desc": "对所有敌方单位造成 8 点伤害，并使所有我方单位接下来 2 次攻击附带溅射。",
+        "effects": [
+          {
+            "type": "damage_all_enemies",
+            "amount": 8
+          },
+          {
+            "type": "buff_splash_all",
+            "value": 2
+          }
+        ]
+      },
+      "starter_deck": [
+        "zeus_spearman",
+        "zeus_spearman",
+        "zeus_thunder_guard",
+        "zeus_thunder_guard",
+        "zeus_archer",
+        "zeus_hermes",
+        "zeus_priest",
+        "zeus_fallbolt"
+      ],
+      "card_pool": [
+        "zeus_spearman",
+        "zeus_thunder_guard",
+        "zeus_archer",
+        "zeus_priest",
+        "zeus_hermes",
+        "zeus_storm_eagle",
+        "zeus_shield_squire",
+        "zeus_chariot",
+        "zeus_ares_shade",
+        "zeus_thunder_titan",
+        "zeus_fallbolt",
+        "zeus_thunderstorm"
+      ]
+    },
+    {
+      "id": "nuwa",
+      "name": "女娲",
+      "title": "创世之母",
+      "emblem": "娲",
+      "color": "#39b98a",
+      "hp": 110,
+      "desc": "抟土造人的大地之母，擅长治疗续航与召唤衍生物。",
+      "awakening": {
+        "name": "补天造化",
+        "emblem": "天",
+        "desc": "恢复主神 20% 最大生命，所有我方单位恢复 8 点生命并获得 6 点护盾，每条战线召唤 1 个五色石灵。",
+        "effects": [
+          {
+            "type": "heal_god_percent",
+            "value": 0.2
+          },
+          {
+            "type": "heal_lane_allies",
+            "lane": "all",
+            "amount": 8
+          },
+          {
+            "type": "shield_lane_allies",
+            "lane": "all",
+            "amount": 6
+          },
+          {
+            "type": "summon",
+            "unit_id": "token_stone_spirit",
+            "lane": "all",
+            "count": 1
+          }
+        ]
+      },
+      "starter_deck": [
+        "nuwa_mudman",
+        "nuwa_mudman",
+        "nuwa_fox",
+        "nuwa_stone_spirit",
+        "nuwa_kunlun_guard",
+        "nuwa_snake_maid",
+        "nuwa_vine_envoy",
+        "nuwa_genesis"
+      ],
+      "card_pool": [
+        "nuwa_mudman",
+        "nuwa_stone_spirit",
+        "nuwa_kunlun_guard",
+        "nuwa_snake_maid",
+        "nuwa_vine_envoy",
+        "nuwa_fox",
+        "nuwa_priest",
+        "nuwa_stone_statue",
+        "nuwa_xuannv",
+        "nuwa_baize",
+        "nuwa_genesis",
+        "nuwa_mend_sky"
+      ]
+    }
+  ]
+}
